@@ -48,6 +48,9 @@ pnpm seed              # seed posts + admin user (ADMIN_PASSWORD env var require
 | `pnpm seed` | Create admin user from `ADMIN_PASSWORD` env var |
 | `pnpm export` | Dump all posts to `data/posts.json` |
 | `pnpm clean` | Remove uploads and reset data |
+| `pnpm compress-uploads` | One-time migration of existing uploads to resized WebP: dry run by default; `--apply` converts and rewrites database paths, `--rollback` undoes it, `--purge --yes` deletes the saved originals |
+
+New image uploads are resized (longest side 2000px) and converted to WebP automatically. GIF and ICO files are stored untouched. Uploaded files are served with a one-year cache header.
 
 ## Environment variables
 
@@ -57,7 +60,8 @@ pnpm seed              # seed posts + admin user (ADMIN_PASSWORD env var require
 | `JWT_SECRET` | Yes | Secret for signing JWTs (server exits if missing) |
 | `PORT` | No | Port to listen on (default: 3001) |
 | `ADMIN_PASSWORD` | Yes (seed) | Admin user password for `pnpm seed` |
-| `CORS_ORIGIN` | No | Comma-separated allowed origins (defaults to `*`) |
+| `CORS_ORIGIN` | Yes (browsers) | Comma-separated allowed origins. When empty, no cross-origin browser requests are allowed |
+| `UPLOADS_DIR` | No | Where uploaded files are stored (default: `uploads`) |
 | `SPOTIFY_CLIENT_ID` | No | Spotify OAuth app client ID |
 | `SPOTIFY_CLIENT_SECRET` | No | Spotify OAuth app client secret |
 | `SPOTIFY_REFRESH_TOKEN` | No | Spotify refresh token |

@@ -8,6 +8,7 @@
     "dev": "tsx index.ts",
     "seed": "tsx scripts/seed.ts",
     "export": "tsx scripts/export.ts",
+    "compress-uploads": "tsx scripts/compress-uploads.ts",
     "clean": "bash scripts/clean.sh",
     "test": "echo \"Error: no test specified\" && exit 1"
   },

@@ -54,7 +54,9 @@ app.use((req, res, next) => {
 app.use(express.json());
 app.use(bodyParser.json());
 app.use(express.urlencoded({ extended: true }));
-app.use('/uploads', express.static('uploads'));
+// Uploaded files get a unique name and are never edited in place, so browsers
+// can cache them for a year. (Dotfiles such as uploads/.originals are not served.)
+app.use('/uploads', express.static(config.uploadsDir, { maxAge: '365d', immutable: true }));
 
 app.get('/', (_req, res) => {
   res.json({ message: 'ok' });

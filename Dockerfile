@@ -5,7 +5,7 @@ WORKDIR /app
 ARG GITHUB_TOKEN
 
 COPY package.json pnpm-lock.yaml .npmrc ./
-RUN npm install -g pnpm && pnpm install --frozen-lockfile && rm .npmrc
+RUN npm install -g pnpm@10.16.1 && pnpm install --frozen-lockfile && rm .npmrc
 
 COPY . .
 

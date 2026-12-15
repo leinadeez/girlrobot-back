@@ -11,6 +11,7 @@ const DEFAULTS: SiteSettings = {
   rssEnabled: false,
   twitchUsername: '',
   steamId: '',
+  wowCharacter: '',
 }
 
 export async function getSettings(): Promise<SiteSettings> {

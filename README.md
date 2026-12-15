@@ -68,10 +68,12 @@ New image uploads are resized (longest side 2000px) and converted to WebP automa
 | `STEAM_API_KEY` | No | Steam Web API key (Steam ID configured via CMS settings) |
 | `TWITCH_CLIENT_ID` | No | Twitch app client ID (username configured via CMS settings) |
 | `TWITCH_CLIENT_SECRET` | No | Twitch app client secret |
+| `BLIZZARD_CLIENT_ID` | No | Battle.net API client ID (WoW Forever character widget) |
+| `BLIZZARD_CLIENT_SECRET` | No | Battle.net API client secret (the character itself is set in the CMS settings) |
 
 ## API
 
-REST API covering posts, pages, tags, settings, polls, visits, media uploads, and widgets (Spotify now-playing, Steam now-gaming, Twitch live status). Write operations require a JWT bearer token. Static files in `uploads/` are served at `/uploads/*`.
+REST API covering posts, pages, tags, settings, polls, visits, media uploads, and widgets (Spotify now-playing, Steam now-gaming, Twitch live status, WoW Forever character). Write operations require a JWT bearer token. Static files in `uploads/` are served at `/uploads/*`.
 
 ## Deployment
 

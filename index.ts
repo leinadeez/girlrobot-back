@@ -12,6 +12,7 @@ import tagsRouter from './routes/tags.js';
 import nowPlayingRouter from './routes/now-playing.js'
 import nowGamingRouter from './routes/now-gaming.js'
 import nowLiveRouter from './routes/now-live.js'
+import wowCharacterRouter from './routes/wow-character.js'
 import pagesRouter from './routes/pages.js';
 import pollsRouter from './routes/polls.js';
 import { startScheduler } from './services/scheduler.js';
@@ -71,6 +72,7 @@ app.use('/tags', tagsRouter);
 app.use('/now-playing', nowPlayingRouter);
 app.use('/now-gaming', nowGamingRouter);
 app.use('/now-live', nowLiveRouter);
+app.use('/wow-character', wowCharacterRouter);
 app.use('/pages', pagesRouter);
 app.use('/polls', pollsRouter);
 

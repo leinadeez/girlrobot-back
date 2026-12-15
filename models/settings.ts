@@ -21,6 +21,7 @@ const settingsSchema = new mongoose.Schema<SiteSettings>({
   rssEnabled: { type: Boolean, default: false },
   twitchUsername: { type: String, default: '' },
   steamId: { type: String, default: '' },
+  wowCharacter: { type: String, default: '' },
   recommendations: [{
     name: { type: String, required: true },
     url: { type: String, required: true },

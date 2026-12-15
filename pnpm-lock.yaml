@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@leinadeez/not-my-types':
-        specifier: ^1.9.2
-        version: 1.9.2
+        specifier: ^1.11.0
+        version: 1.11.0
       bcrypt:
         specifier: ^6.0.0
         version: 6.0.0
@@ -368,8 +368,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@leinadeez/not-my-types@1.9.2':
-    resolution: {integrity: sha512-bmxLcSqpsJIEvvk7RBgMLTkG9B+LNrA4RSWQxI2zU6Jcf5bAs5Ir2WdcWsiuE5PMBM24D/h03YwkYFTOay4Ovg==, tarball: https://npm.pkg.github.com/download/@leinadeez/not-my-types/1.9.2/4fbd75f6641a72e52bbaf013dbf075c053ab79b3}
+  '@leinadeez/not-my-types@1.11.0':
+    resolution: {integrity: sha512-xDY+WjFjaQ3UreqjilL++trDo92QAuXZmLuwg+rDGK3dVn8L4YEv4CEGc2mp46FDLGqE9GeaD+JUTNn2fYdpDQ==, tarball: https://npm.pkg.github.com/download/@leinadeez/not-my-types/1.11.0/a7f1bd675c6429283defa073237bd4d5d8163c31}
 
   '@mongodb-js/saslprep@1.6.5':
     resolution: {integrity: sha512-MTNAZgvIvwTvtlrO2kvvdbI2NsGwBsEvBgTOSu8QelLlqbILl5xu7HyketKDgbvfsKFVkCTbAbZrWZKEuJlJsw==}
@@ -1197,7 +1197,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@leinadeez/not-my-types@1.9.2': {}
+  '@leinadeez/not-my-types@1.11.0': {}
 
   '@mongodb-js/saslprep@1.6.5':
     dependencies:
